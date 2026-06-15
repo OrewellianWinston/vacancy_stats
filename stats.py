@@ -87,6 +87,17 @@ def print_skills(rows):
         print(skill, "-", count)
 
 
+def print_python_titles(rows):
+    print()
+    print("Похожие на python:")
+    for row in rows:
+        title = row.get("title", "")
+        skills = row.get("skills", "")
+        text = (title + " " + skills).lower()
+        if "python" in text:
+            print("-", title, "/", row.get("city", ""))
+
+
 def main():
     if len(sys.argv) < 2:
         print("Укажите csv файл")
@@ -97,6 +108,7 @@ def main():
     print_salary(rows)
     print_cities(rows)
     print_skills(rows)
+    print_python_titles(rows)
 
 
 if __name__ == "__main__":
