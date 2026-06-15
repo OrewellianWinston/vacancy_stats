@@ -103,7 +103,12 @@ def main():
         print("Укажите csv файл")
         return
 
-    rows = read_vacancies(sys.argv[1])
+    try:
+        rows = read_vacancies(sys.argv[1])
+    except FileNotFoundError:
+        print("Файл не найден")
+        return
+
     print("Вакансий:", len(rows))
     print_salary(rows)
     print_cities(rows)
