@@ -1,0 +1,6 @@
+title,city,salary_from,salary_to,skills
+Python разработчик стажер,Москва,60000,90000,"python,sql,git"
+Junior backend разработчик,Казань,50000,80000,"python,flask,postgres"
+Помощник программиста,Екатеринбург,40000,65000,"python,excel"
+Junior Python developer,Москва,70000,100000,"python,django,git"
+Разработчик скриптов,Новосибирск,45000,70000,"python,parsing,requests"
